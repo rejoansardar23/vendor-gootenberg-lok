@@ -32,7 +32,8 @@ func cliBinary(t *testing.T) string {
 
 		cliBinaryPath = filepath.Join(dir, "lok")
 
-		out, err := exec.Command("go", "build", "-o", cliBinaryPath, "../../cmd/lok").CombinedOutput()
+		// The test binary can be built from a checkout mounted by another user.
+		out, err := exec.Command("go", "build", "-buildvcs=false", "-o", cliBinaryPath, "../../cmd/lok").CombinedOutput()
 		if err != nil {
 			cliBinaryErr = &buildError{err: err, out: string(out)}
 		}
