@@ -12,6 +12,7 @@ RUN echo "deb http://deb.debian.org/debian trixie-backports main" >> /etc/apt/so
   ca-certificates \
   curl \
   gcc \
+  git \
   libc6-dev \
   fontconfig \
   fonts-liberation \
