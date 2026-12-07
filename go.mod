@@ -1,8 +1,8 @@
-module github.com/gotenberg/lok
+module github.com/rejoansardar23/vendor-gootenberg-lok
 
 go 1.27.3
 
-require github.com/gotenberg/litho v0.0.24
+require github.com/rejoansardar23/vendor-gootenberg-litho v0.0.25-0.20261207184117-23482dba4136
 
 require (
 	github.com/andybalholm/brotli v1.3.0 // indirect

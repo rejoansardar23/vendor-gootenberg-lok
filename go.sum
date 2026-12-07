@@ -20,8 +20,8 @@ github.com/golang/groupcache v0.0.0-20241129210726-2c02b8208cf8/go.mod h1:wcDNUv
 github.com/google/go-cmp v0.6.0/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
 github.com/google/pprof v0.0.0-20261118010117-084b33a85f63 h1:dTH7+vX2yD0Xq3wXeU6R1s5uUuJC8o9sDW8g2k4bAg4=
 github.com/google/pprof v0.0.0-20261118010117-084b33a85f63/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
-github.com/gotenberg/litho v0.0.24 h1:SBlYNrnL1S0ZSEglJRrQ2mAeiBsJNr5RhBP6EhCkxYg=
-github.com/gotenberg/litho v0.0.24/go.mod h1:UHwIc1GVEcDdfIz004OeHOG6t9YD/otgO/gtCu5nD3s=
+github.com/rejoansardar23/vendor-gootenberg-litho v0.0.25-0.20261207184117-23482dba4136 h1:sm/w5VD13SLu2vthWzRybqZh9+BhYNThBhLqKPXBK4w=
+github.com/rejoansardar23/vendor-gootenberg-litho v0.0.25-0.20261207184117-23482dba4136/go.mod h1:4oBw9cWGHH5rsOcOaqjdSb1Fjk3QMu9O3g114SUMR04=
 github.com/xyproto/randomstring v1.0.5 h1:YtlWPoRdgMu3NZtP45drfy1GKoojuR7hmRcnhZqKjWU=
 github.com/xyproto/randomstring v1.0.5/go.mod h1:rgmS5DeNXLivK7YprL0pY+lTuhNQW3iGxZ18UQApw/E=
 github.com/yuin/goldmark v1.4.13/go.mod h1:6yULJ656Px+3vBD8DxQVa3kxgyrAnzto9xy5taEt/CY=

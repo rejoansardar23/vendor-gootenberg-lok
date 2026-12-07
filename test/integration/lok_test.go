@@ -11,7 +11,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/gotenberg/lok/pkg/lok"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok"
 )
 
 // sharedOffice is a single LibreOfficeKit instance shared across all

@@ -1,6 +1,7 @@
 name: Continuous Integration
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -9,7 +10,7 @@ on:
       - main
 
 concurrency:
-  group: ${{ (github.event_name == 'pull_request' && github.event.pull_request.number) || 'main' }}
+  group: ${{ (github.event_name == 'pull_request' && github.event.pull_request.number) || github.ref }}
   cancel-in-progress: true
 
 permissions:
@@ -19,6 +20,7 @@ jobs:
   build-test:
     name: Build test image
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     steps:
       - name: Checkout source code
         uses: actions/checkout@v7
@@ -30,14 +32,16 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           context: .
-          tags: lok-testing
+          tags: vendor-gootenberg-lok-testing
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
   lint:
+    if: github.repository == 'rejoansardar23/vendor-gootenberg-lok'
     name: Lint Golang codebase
     needs: build-test
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     steps:
       - name: Checkout source code
         uses: actions/checkout@v7
@@ -50,7 +54,7 @@ jobs:
         with:
           context: .
           load: true
-          tags: lok-testing
+          tags: vendor-gootenberg-lok-testing
           cache-from: type=gha
 
       - name: Run linters
@@ -59,6 +63,7 @@ jobs:
   lint-prettier:
     name: Lint non-Golang codebase
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     steps:
       - name: Checkout source code
         uses: actions/checkout@v7
@@ -78,6 +83,7 @@ jobs:
     name: Run unit tests
     needs: build-test
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     steps:
       - name: Checkout source code
         uses: actions/checkout@v7
@@ -90,7 +96,7 @@ jobs:
         with:
           context: .
           load: true
-          tags: lok-testing
+          tags: vendor-gootenberg-lok-testing
           cache-from: type=gha
 
       - name: Run unit tests
@@ -100,6 +106,7 @@ jobs:
     name: Run integration tests
     needs: build-test
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     steps:
       - name: Checkout source code
         uses: actions/checkout@v7
@@ -112,19 +119,20 @@ jobs:
         with:
           context: .
           load: true
-          tags: lok-testing
+          tags: vendor-gootenberg-lok-testing
           cache-from: type=gha
 
       - name: Run integration tests
         run: make test-integration
 
   snapshot:
-    if: github.event_name == 'pull_request'
+    if: github.repository == 'rejoansardar23/vendor-gootenberg-lok' && (github.event_name == 'pull_request')
     needs:
       - test-unit
       - test-integration
     name: Snapshot release
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     # Same container and dependencies as the release workflow.
     container: debian:trixie-slim
     steps:

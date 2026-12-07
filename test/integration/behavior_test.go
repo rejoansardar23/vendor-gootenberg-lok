@@ -11,9 +11,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gotenberg/litho/pkg/models"
+	"github.com/rejoansardar23/vendor-gootenberg-litho/pkg/models"
 
-	"github.com/gotenberg/lok/pkg/lok"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok"
 )
 
 // convertFixture runs a full [lok.Convert] of input into a temp PDF and returns

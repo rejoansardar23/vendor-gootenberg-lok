@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gotenberg/lok/pkg/lok"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok"
 )
 
 // trackedChangesDocument writes a DOCX holding one tracked insertion and one

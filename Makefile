@@ -5,7 +5,7 @@ GO_VERSION ?= 1.27.3
 # it. It is built into the test image, and the Dockerfile defaults must match
 # these values because CI builds the image without build args.
 GOLANGCI_LINT_VERSION ?= v2.15.0
-DOCKER_IMAGE=lok-testing
+DOCKER_IMAGE=vendor-gootenberg-lok-testing
 
 .PHONY: help
 help: ## Show the help
@@ -49,5 +49,5 @@ test-integration: ## Run integration tests in Docker
 # go install golang.org/x/tools/cmd/godoc@latest
 .PHONY: godoc
 godoc: ## Browse docs at http://localhost:6060
-	$(info http://localhost:6060/pkg/github.com/gotenberg/lok)
+	$(info http://localhost:6060/pkg/github.com/rejoansardar23/vendor-gootenberg-lok)
 	godoc -http=:6060

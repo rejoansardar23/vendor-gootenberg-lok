@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/gotenberg/lok/pkg/lok"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok"
 )
 
 func BenchmarkLifecycle_200Conversions(b *testing.B) {

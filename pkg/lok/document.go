@@ -3,7 +3,7 @@ package lok
 import (
 	"fmt"
 
-	"github.com/gotenberg/lok/pkg/lok/internal/cgo"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok/internal/cgo"
 )
 
 // Document wraps a LibreOfficeKit document handle for format conversion and

@@ -9,6 +9,7 @@ permissions:
 
 jobs:
   release:
+    if: github.repository == 'gotenberg/lok'
     name: Release binaries
     runs-on: ubuntu-latest
     # Gotenberg's base image: the binaries need no newer glibc than it has.

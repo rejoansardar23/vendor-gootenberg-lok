@@ -1,7 +1,7 @@
 #!/bin/sh
 # Installs the lok CLI from a GitHub release.
 #
-#   curl -fsSL https://raw.githubusercontent.com/gotenberg/lok/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/rejoansardar23/vendor-gootenberg-lok/main/install.sh | sh
 #
 # Environment:
 #   LOK_VERSION      release tag to install, for example v1.2.3 (default: the newest release)
@@ -13,7 +13,7 @@
 
 set -eu
 
-REPO="gotenberg/lok"
+REPO="rejoansardar23/vendor-gootenberg-lok"
 RELEASES="https://github.com/${REPO}/releases"
 INSTALL_DIR="${LOK_INSTALL_DIR:-/usr/local/bin}"
 

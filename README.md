@@ -1,9 +1,9 @@
-# lok
+# vendor-gootenberg-lok
 
 Go library and CLI providing CGO bindings to [LibreOfficeKit](https://docs.libreoffice.org/libreofficekit.html) for document-to-PDF conversion. It loads LibreOffice as an in-process shared library via `dlopen`, eliminating the need for Python or UNO sockets.
 
 > [!NOTE]
-> lok powers the LibreOffice conversions of [Gotenberg](https://github.com/gotenberg/gotenberg) 9. Its API is pre-1.0 and may change between releases.
+> lok powers the LibreOffice conversions of [gootrjberg](https://github.com/rejoansardar23/gootrjberg) 9. Its API is pre-1.0 and may change between releases.
 
 ## Prerequisites
 
@@ -30,10 +30,10 @@ apt-get install -y \
 
 ## CLI
 
-Prebuilt `lok` binaries for Linux (amd64, 386, arm64, armv7, ppc64le), the platforms Gotenberg ships, come with each [GitHub release](https://github.com/gotenberg/lok/releases). They need glibc 2.34+ and LibreOffice at runtime. The install script downloads one, verifies its checksum and installs it in `/usr/local/bin`:
+When releases publish binaries, the prebuilt `lok` binaries for Linux (amd64, 386, arm64, armv7, ppc64le), the platforms Gotenberg ships, are available on the [GitHub Releases page](https://github.com/rejoansardar23/vendor-gootenberg-lok/releases). They need glibc 2.34+ and LibreOffice at runtime. Build from source with the commands below if there is no release binary for your platform. The install script downloads an available archive, verifies its checksum and installs it in `/usr/local/bin`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/gotenberg/lok/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/rejoansardar23/vendor-gootenberg-lok/main/install.sh | sh
 ```
 
 Set `LOK_VERSION=v1.2.3` to pin a release and `LOK_INSTALL_DIR` to install elsewhere.
@@ -108,7 +108,7 @@ The `cmd/lok` binary sidesteps all of these: the caller spawns it as a subproces
 When embedding directly is acceptable (short-lived or controlled processes; otherwise prefer the CLI):
 
 ```go
-import "github.com/gotenberg/lok/pkg/lok"
+import "github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok"
 
 office, err := lok.Init("/usr/lib/libreoffice/program")
 if err != nil {
@@ -158,5 +158,5 @@ report, err := lc.Convert("input.docx", "output.pdf", lok.DefaultOptions())
 ## Contributing
 
 - Contributing guide: [CONTRIBUTING.md](CONTRIBUTING.md)
-- Bug reports: [GitHub Issues](https://github.com/gotenberg/lok/issues)
+- Bug reports: [GitHub Issues](https://github.com/rejoansardar23/vendor-gootenberg-lok/issues)
 - Security vulnerabilities: [SECURITY.md](SECURITY.md)

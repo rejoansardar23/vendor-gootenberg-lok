@@ -22,7 +22,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/gotenberg/lok/pkg/lok"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok"
 )
 
 // signedODT writes a one-paragraph ODT signed with a certificate whose

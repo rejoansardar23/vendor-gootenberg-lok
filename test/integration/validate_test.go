@@ -8,8 +8,8 @@ import (
 	"image/png"
 	"testing"
 
-	"github.com/gotenberg/litho/pkg/models"
-	"github.com/gotenberg/litho/pkg/pdf"
+	"github.com/rejoansardar23/vendor-gootenberg-litho/pkg/models"
+	"github.com/rejoansardar23/vendor-gootenberg-litho/pkg/pdf"
 )
 
 // These helpers read the output with litho, in process, so integration tests

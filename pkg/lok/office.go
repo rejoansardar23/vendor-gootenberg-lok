@@ -9,8 +9,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/gotenberg/lok/pkg/lok/internal/cgo"
-	"github.com/gotenberg/lok/pkg/lok/internal/profile"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok/internal/cgo"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok/internal/profile"
 )
 
 // Office wraps a LibreOfficeKit instance for document conversion.

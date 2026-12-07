@@ -5,7 +5,7 @@ import (
 	"flag"
 	"testing"
 
-	"github.com/gotenberg/lok/pkg/lok"
+	"github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok"
 )
 
 // TestBuildOptsFromRequest_WatermarkZeros pins that a long-running request

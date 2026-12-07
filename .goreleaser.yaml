@@ -1,6 +1,6 @@
 version: 2
 
-project_name: lok
+project_name: vendor-gootenberg-lok
 
 # lok needs cgo, so each target builds with a cross compiler for the platforms
 # Gotenberg ships. The release workflow runs in debian:trixie-slim, the base of
@@ -48,7 +48,8 @@ builds:
           - CC=powerpc64le-linux-gnu-gcc
 
 archives:
-  - formats: [tar.gz]
+  - name_template: "lok_{{ .Version }}_{{ .Os }}_{{ .Arch }}{{ if .Arm }}v{{ .Arm }}{{ end }}"
+    formats: [tar.gz]
     files:
       - LICENSE
       - README.md

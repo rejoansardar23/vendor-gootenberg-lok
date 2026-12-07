@@ -6,7 +6,7 @@ Only the latest version receives security updates and patches. Keep your environ
 
 ## Reporting a Vulnerability
 
-Do not publish vulnerabilities publicly. Report them through [GitHub's private vulnerability reporting](https://github.com/gotenberg/lok/security/advisories/new).
+Do not publish vulnerabilities publicly. Report them through [GitHub's private vulnerability reporting](https://github.com/rejoansardar23/vendor-gootenberg-lok/security/advisories/new).
 
 Include:
 

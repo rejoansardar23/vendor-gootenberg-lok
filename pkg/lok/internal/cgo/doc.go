@@ -11,5 +11,5 @@
 // [Office.TrimMemory] is a no-op.
 //
 // This package is internal and must not be imported outside of
-// [github.com/gotenberg/lok/pkg/lok].
+// [github.com/rejoansardar23/vendor-gootenberg-lok/pkg/lok].
 package cgo

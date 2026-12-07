@@ -57,7 +57,7 @@ formatters:
       sections:
         - standard
         - default
-        - prefix(github.com/gotenberg/lok)
+        - prefix(github.com/rejoansardar23/vendor-gootenberg-lok)
       custom-order: true
   exclusions:
     generated: lax
